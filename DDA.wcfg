@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="C:/Users/ARMAN/Desktop/Project/LineAlgorithm/Linetb_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="linetb" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_unsigned" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="24" />
+   <wvobject fp_name="/linetb/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/start" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/reset_in" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">reset_in</obj_property>
+      <obj_property name="ObjectShortName">reset_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/algorithm_select" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">algorithm_select</obj_property>
+      <obj_property name="ObjectShortName">algorithm_select</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/x" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">x[3:0]</obj_property>
+      <obj_property name="ObjectShortName">x[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/y" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">y[3:0]</obj_property>
+      <obj_property name="ObjectShortName">y[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/uut/first_x" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">first_x[3:0]</obj_property>
+      <obj_property name="ObjectShortName">first_x[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/uut/first_y" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">first_y[3:0]</obj_property>
+      <obj_property name="ObjectShortName">first_y[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/uut/dda_x" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">dda_x[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dda_x[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/uut/dda_y" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">dda_y[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dda_y[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/uut/x_last" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">x_last[3:0]</obj_property>
+      <obj_property name="ObjectShortName">x_last[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/uut/y_last" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">y_last[3:0]</obj_property>
+      <obj_property name="ObjectShortName">y_last[3:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/ramdacd" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">ramdacd[7:0]</obj_property>
+      <obj_property name="ObjectShortName">ramdacd[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/rs" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">rs[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rs[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/pixel" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">pixel[7:0]</obj_property>
+      <obj_property name="ObjectShortName">pixel[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/uut/acknowledge" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">acknowledge</obj_property>
+      <obj_property name="ObjectShortName">acknowledge</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/wrn" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">wrn</obj_property>
+      <obj_property name="ObjectShortName">wrn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/hsync" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">hsync</obj_property>
+      <obj_property name="ObjectShortName">hsync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/vsync" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">vsync</obj_property>
+      <obj_property name="ObjectShortName">vsync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/triste" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">triste</obj_property>
+      <obj_property name="ObjectShortName">triste</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/rramce" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rramce</obj_property>
+      <obj_property name="ObjectShortName">rramce</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/pixelclk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">pixelclk</obj_property>
+      <obj_property name="ObjectShortName">pixelclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/clk_period" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">clk_period</obj_property>
+      <obj_property name="ObjectShortName">clk_period</obj_property>
+   </wvobject>
+   <wvobject fp_name="/linetb/pixelclk_period" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">pixelclk_period</obj_property>
+      <obj_property name="ObjectShortName">pixelclk_period</obj_property>
+   </wvobject>
+</wave_config>
